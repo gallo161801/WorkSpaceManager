@@ -1,6 +1,6 @@
 # WorkSpaceManager
 
-A production-ready workspace booking and management system built with .NET 8 microservices architecture.
+A production-ready workspace booking and management system built with .NET 8 microservices architecture. 
 
 ## 🏗️ Architecture
 
